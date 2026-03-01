@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bullet Dodge: Power Rush</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <h1>Bullet Dodge: Power Rush</h1>
+    <p class="subtitle">Move with <strong>WASD</strong> or <strong>Arrow Keys</strong>. Hold <strong>Space</strong> to auto-fire.</p>
+
+    <section class="hud" aria-live="polite">
+      <div>Health: <span id="health">100</span></div>
+      <div>Score: <span id="score">0</span></div>
+      <div>Time: <span id="time">0.0</span>s</div>
+      <div id="powerupStatus">Power-up: None</div>
+    </section>
+
+    <canvas id="gameCanvas" width="900" height="540" aria-label="Game area"></canvas>
+
+    <section class="controls">
+      <button id="startBtn">Start / Restart</button>
+      <span id="message">Click start to play.</span>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
